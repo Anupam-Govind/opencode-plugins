@@ -20,18 +20,13 @@ Displays the timestamp when each user prompt was sent in the top-left corner of 
 
 ## Installation
 
-### Option 1: Install directly from Git with OpenCode (Recommended)
+### Option 1: Install directly from GitHub with OpenCode (Recommended)
 
-No clone required. Once this repository is pushed to a Git host (GitHub, GitLab, internal Git, etc.), install any plugin directly with `opencode plugin add` — OpenCode will also automatically check for updates on `#main`:
+No clone required. Install any plugin directly with `opencode plugin add` — OpenCode will also automatically check for updates on `#main`:
 
 ```sh
-# GitHub
-opencode plugin add 'github:<owner>/<repo>#main::path:aside'
-opencode plugin add 'github:<owner>/<repo>#main::path:prompt-time'
-
-# GitLab / self-hosted Git (HTTPS or SSH)
-opencode plugin add 'git+ssh://git@<host>/<org>/<repo>.git#main::path:aside'
-opencode plugin add 'git+ssh://git@<host>/<org>/<repo>.git#main::path:prompt-time'
+opencode plugin add 'github:Anupam-Govind/opencode-plugins#main::path:aside'
+opencode plugin add 'github:Anupam-Govind/opencode-plugins#main::path:prompt-time'
 ```
 
 Verify and manage with:
@@ -46,8 +41,8 @@ opencode plugin update
 Works in any environment (including offline / air-gapped machines). Installs plugins into OpenCode's auto-discovered global plugin directory (`~/.config/opencode/plugins/` or `$XDG_CONFIG_HOME/opencode/plugins/`), requiring no edits to `cli.json` or `opencode.json`.
 
 ```sh
-git clone <repo-url>
-cd opencode-plugin
+git clone https://github.com/Anupam-Govind/opencode-plugins.git
+cd opencode-plugins
 
 # Install all plugins (copies into ~/.config/opencode/plugins/)
 ./install.sh
@@ -58,8 +53,8 @@ cd opencode-plugin
 # Or symlink for local development (changes auto-reload in OpenCode)
 ./install.sh --link
 
-# Or run `opencode plugin add` for all plugins from a remote URL
-./install.sh --git 'github:<owner>/<repo>'
+# Or run `opencode plugin add` for all plugins from GitHub
+./install.sh --git 'github:Anupam-Govind/opencode-plugins'
 ```
 
 To uninstall:

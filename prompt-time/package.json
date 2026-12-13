@@ -2,6 +2,11 @@
   "name": "opencode-plugin-prompt-time",
   "version": "0.1.0",
   "description": "Display the sent timestamp on every user prompt message block in OpenCode TUI",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anupam-Govind/opencode-plugins.git",
+    "directory": "prompt-time"
+  },
   "type": "module",
   "exports": {
     "./tui": "./tui.tsx"
